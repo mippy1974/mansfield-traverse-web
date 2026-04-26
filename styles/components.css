@@ -1,0 +1,437 @@
+/* ===== INTERACTIVE COMPONENTS ===== */
+
+/* Section Toggle Buttons */
+.section-toggle {
+  background: none;
+  border: 1px solid var(--forest);
+  color: var(--forest);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-family: 'Fraunces', serif;
+  font-weight: 500;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 16px;
+  transition: all 0.2s ease;
+}
+
+.section-toggle:hover {
+  background: var(--forest);
+  color: var(--paper-white);
+}
+
+.section-head.collapsed {
+  opacity: 0.7;
+}
+
+/* Clickable Tree Nodes */
+.frame svg text.tree-node-label {
+  cursor: pointer;
+  transition: fill 0.2s ease;
+}
+
+.frame svg text.tree-node-label:hover {
+  fill: var(--terracotta) !important;
+  stroke: rgba(243, 236, 221, 0.95) !important;
+}
+
+/* Dignity Line Checklist */
+.dignity-checklist {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 8px;
+  padding: 2rem;
+  margin-top: 2rem;
+  border: 1px solid rgba(59, 82, 64, 0.2);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+
+.dignity-checklist h3 {
+  color: var(--forest);
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.checklist-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5rem;
+}
+
+.checklist-table th {
+  background: var(--forest);
+  color: var(--paper-white);
+  padding: 1rem 0.75rem;
+  text-align: center;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.checklist-table th:first-child {
+  text-align: left;
+  padding-left: 1.5rem;
+}
+
+.checklist-table td {
+  padding: 1rem 0.75rem;
+  border-bottom: 1px solid rgba(139, 139, 139, 0.2);
+  text-align: center;
+}
+
+.checklist-table td:first-child {
+  text-align: left;
+  padding-left: 1.5rem;
+  font-weight: 500;
+  color: var(--forest);
+}
+
+.checklist-row {
+  transition: background-color 0.2s ease;
+}
+
+.checklist-row:hover {
+  background: rgba(29, 158, 117, 0.05);
+}
+
+.checklist-row.complete {
+  background: rgba(29, 158, 117, 0.1);
+}
+
+.dignity-checkbox {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--forest);
+  cursor: pointer;
+  margin: 0;
+}
+
+.checklist-progress {
+  text-align: center;
+  padding: 1rem;
+  background: rgba(59, 82, 64, 0.05);
+  border-radius: 6px;
+  font-weight: 500;
+  color: var(--forest);
+}
+
+/* Practitioner validation (Presence / Position / Preference) */
+.practitioner-validation .validation-lead {
+  text-align: center;
+  max-width: 42rem;
+  margin: 0 auto 2rem;
+  color: var(--text-dark);
+  line-height: 1.55;
+}
+
+.practitioner-validation .validation-pillar {
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(59, 82, 64, 0.15);
+}
+
+.practitioner-validation .validation-pillar:last-of-type {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.practitioner-validation .validation-pillar h4 {
+  font-family: 'Fraunces', serif;
+  color: var(--forest);
+  font-size: 1.15rem;
+  margin: 0 0 0.35rem;
+}
+
+.practitioner-validation .validation-prompt {
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--forest);
+  opacity: 0.9;
+  margin: 0 0 1rem;
+}
+
+.practitioner-validation .validation-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.practitioner-validation .validation-list li {
+  margin-bottom: 0.85rem;
+  line-height: 1.5;
+}
+
+.practitioner-validation .validation-list label {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  cursor: pointer;
+  font-weight: 400;
+  color: var(--text-dark);
+}
+
+.practitioner-validation .validation-list .dignity-checkbox {
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}
+
+.node-item.dignity-validated {
+  border-left-color: var(--accent-green);
+  background: rgba(29, 158, 117, 0.08);
+}
+
+.node-item.dignity-validated .node-number {
+  background: var(--accent-green);
+}
+
+/* Practice Tool */
+.practice-tool {
+  background: rgba(155, 130, 56, 0.08);
+  border-radius: 8px;
+  padding: 2rem;
+  margin: 3rem 0;
+  border: 1px solid rgba(155, 130, 56, 0.2);
+}
+
+.practice-tool h3 {
+  color: var(--gold);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.practice-tool label {
+  display: block;
+  margin-bottom: 0.75rem;
+  font-weight: 500;
+  color: var(--forest);
+}
+
+.practice-tool input[type="text"] {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid rgba(139, 139, 139, 0.4);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1rem;
+  background: white;
+  margin-bottom: 1rem;
+}
+
+.practice-tool input[type="text"]:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 2px rgba(155, 130, 56, 0.2);
+}
+
+.practice-button {
+  background: var(--gold);
+  color: var(--paper-white);
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: 'Fraunces', serif;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: background-color 0.2s ease;
+}
+
+.practice-button:hover {
+  background: var(--forest);
+}
+
+#practice-output.practice-output,
+.practice-output {
+  margin-top: 1.5rem;
+  font-size: 1rem;
+  line-height: 1.65;
+  letter-spacing: normal;
+  word-spacing: normal;
+  font-family: 'Newsreader', serif;
+  color: var(--text-dark);
+}
+
+.practice-output-empty {
+  margin: 0;
+  color: var(--terracotta);
+  letter-spacing: normal;
+  word-spacing: normal;
+  font-family: 'Newsreader', serif;
+}
+
+.practice-result {
+  padding: 1.5rem;
+  background: white;
+  border-radius: 6px;
+  border-left: 3px solid var(--forest);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  letter-spacing: normal;
+  word-spacing: normal;
+  font-family: 'Newsreader', serif;
+  color: var(--text-dark);
+}
+
+.practice-result strong {
+  letter-spacing: normal;
+  word-spacing: normal;
+  font-family: 'Newsreader', serif;
+}
+
+.practice-result-line,
+.practice-result-body {
+  margin: 0 0 1rem;
+  letter-spacing: normal;
+  word-spacing: normal;
+}
+
+.practice-result-next {
+  margin: 1.25rem 0 0.5rem;
+  letter-spacing: normal;
+  word-spacing: normal;
+}
+
+.practice-result-steps {
+  margin: 0;
+  padding-left: 1.35rem;
+  letter-spacing: normal;
+  word-spacing: normal;
+}
+
+.practice-result-steps li {
+  margin-bottom: 0.35rem;
+  letter-spacing: normal;
+  word-spacing: normal;
+}
+
+.practice-result-steps li:last-child {
+  margin-bottom: 0;
+}
+
+/* Export Controls */
+.export-controls {
+  margin: 3rem 0;
+  text-align: center;
+  padding: 2rem;
+  background: rgba(59, 82, 64, 0.03);
+  border-radius: 8px;
+}
+
+.export-btn {
+  background: var(--terracotta);
+  color: var(--paper-white);
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: 'Fraunces', serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin: 0 0.5rem 0.75rem;
+  transition: background 0.2s ease;
+}
+
+.export-btn:hover {
+  background: var(--forest-deep);
+}
+
+/* Responsive Checklist Design */
+@media (max-width: 768px) {
+  .dignity-checklist {
+    padding: 1.5rem;
+  }
+
+  .checklist-table {
+    font-size: 0.9rem;
+  }
+
+  .checklist-table th,
+  .checklist-table td {
+    padding: 0.75rem 0.5rem;
+  }
+
+  .checklist-table th:first-child,
+  .checklist-table td:first-child {
+    padding-left: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .dignity-checklist {
+    padding: 1rem;
+  }
+
+  .checklist-table {
+    font-size: 0.8rem;
+  }
+
+  .checklist-table th,
+  .checklist-table td {
+    padding: 0.5rem 0.25rem;
+  }
+
+  .checklist-table th:first-child,
+  .checklist-table td:first-child {
+    padding-left: 0.75rem;
+  }
+
+  .dignity-checkbox {
+    width: 16px;
+    height: 16px;
+  }
+
+  .practice-tool {
+    padding: 1.5rem;
+  }
+
+  .export-btn {
+    padding: 0.6rem 1rem;
+    font-size: 0.85rem;
+    margin: 0 0.25rem 0.5rem;
+  }
+}
+
+/* Animation for smooth transitions */
+@keyframes highlightFade {
+  0% {
+    background: rgba(29, 158, 117, 0.2);
+  }
+  100% {
+    background: transparent;
+  }
+}
+
+.node-item.highlight-animation {
+  animation: highlightFade 3s ease-out;
+}
+
+/* Loading states */
+.loading-indicator {
+  text-align: center;
+  padding: 2rem;
+  color: var(--text-medium);
+  font-style: italic;
+}
+
+/* Error states */
+.error-message {
+  background: rgba(220, 53, 69, 0.1);
+  color: #721c24;
+  padding: 1rem;
+  border-radius: 6px;
+  border-left: 3px solid #dc3545;
+  margin: 1rem 0;
+}
+
+/* Success states */
+.success-message {
+  background: rgba(29, 158, 117, 0.1);
+  color: #155724;
+  padding: 1rem;
+  border-radius: 6px;
+  border-left: 3px solid var(--accent-green);
+  margin: 1rem 0;
+}

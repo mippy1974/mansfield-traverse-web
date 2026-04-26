@@ -1,0 +1,12 @@
+{
+  "name": "mansfield-traverse-web",
+  "version": "1.0.0",
+  "description": "Interactive web application for The Mansfield Traverse methodology",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "dev": "python3 -m http.server 8080"
+  },
+  "author": "Melissa Mansfield, PhD, NAPG-C",
+  "license": "MIT"
+}

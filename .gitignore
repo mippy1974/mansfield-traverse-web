@@ -1,0 +1,5 @@
+.DS_Store
+node_modules/
+*.log
+.vscode/settings.json
+.cursor/settings.json

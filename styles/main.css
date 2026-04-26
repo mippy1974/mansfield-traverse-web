@@ -1,0 +1,474 @@
+/* ===== CSS VARIABLES ===== */
+:root {
+  --paper-white: #F3ECDD;
+  --forest: #3B5240;
+  --forest-deep: #27362C;
+  --terracotta: #B06A3F;
+  --gold: #9B8238;
+  --text-dark: #1D2320;
+  --text-medium: #5F5E5A;
+  --text-light: #8B8A85;
+  --accent-light: #E1F5EE;
+  --accent-green: #1D9E75;
+  --border-radius: 6px;
+  --shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  --transition: all 0.3s ease;
+}
+
+/* ===== BASE STYLES ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Newsreader', serif;
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: var(--text-dark);
+  background: var(--paper-white);
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: -0.01em;
+  word-spacing: 0;
+}
+
+/* ===== TYPOGRAPHY ===== */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--forest-deep);
+  letter-spacing: -0.02em;
+  word-spacing: 0;
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.5rem; }
+
+p {
+  margin-bottom: 1rem;
+}
+
+strong {
+  font-weight: 600;
+  color: var(--forest);
+}
+
+em {
+  font-style: italic;
+}
+
+/* ===== HEADER ===== */
+.header {
+  background: linear-gradient(135deg, var(--forest), var(--forest-deep));
+  color: var(--paper-white);
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.header-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.main-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #fff9f1;
+  letter-spacing: -0.025em;
+  word-spacing: 0;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+.subtitle {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  opacity: 0.9;
+}
+
+.tagline {
+  font-size: 1.125rem;
+  opacity: 0.8;
+  font-style: italic;
+}
+
+/* ===== MAIN CONTENT ===== */
+.content {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 2rem 4rem;
+}
+
+/* ===== SECTION HEADERS ===== */
+.section-head {
+  text-align: center;
+  padding: 2rem 0;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.section-head h2 {
+  font-size: 2.25rem;
+  color: var(--forest);
+  margin-bottom: 0.5rem;
+}
+
+.section-head::after {
+  content: '';
+  display: block;
+  width: 120px;
+  height: 3px;
+  background: var(--terracotta);
+  margin: 1rem auto 0;
+  border-radius: 2px;
+}
+
+/* ===== TREE SECTION ===== */
+.tree-section {
+  margin-bottom: 8rem;
+  padding: 3rem;
+  border: 1px solid rgba(59, 82, 64, 0.35);
+  border-radius: calc(var(--border-radius) + 2px);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.6));
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.walkthrough-section {
+  margin-top: 6rem;
+}
+
+.tree-content {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  margin-bottom: 4rem;
+}
+
+.frame {
+  text-align: center;
+  margin: 2rem 0 0;
+  padding: 3rem 3rem;
+  border: 1px solid rgba(59, 82, 64, 0.4);
+  border-radius: var(--border-radius);
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.tree-description {
+  font-style: italic;
+  color: var(--text-medium);
+  text-align: center;
+  margin-top: 3rem;
+  padding: 2rem 2rem;
+  border-top: none;
+  border: 1px solid rgba(139, 139, 139, 0.35);
+  border-radius: var(--border-radius);
+  background: rgba(255, 255, 255, 0.8);
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* ===== WALKTHROUGH STYLES ===== */
+.walkthrough {
+  display: grid;
+  gap: 2.5rem;
+  margin-top: 3rem;
+}
+
+.node-item {
+  padding: 2rem;
+  border-left: 4px solid var(--forest);
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 0 var(--border-radius) var(--border-radius) 0;
+  transition: var(--transition);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.node-item:hover {
+  background: rgba(255, 255, 255, 0.9);
+  transform: translateX(4px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.node-item.highlighted {
+  background: var(--accent-light);
+  transform: scale(1.02);
+  border-left-color: var(--accent-green);
+  padding-left: 24px;
+  box-shadow: var(--shadow);
+}
+
+.node-number {
+  display: inline-block;
+  width: 2.5rem;
+  height: 2.5rem;
+  background: var(--forest);
+  color: var(--paper-white);
+  border-radius: 50%;
+  text-align: center;
+  line-height: 2.5rem;
+  font-weight: 600;
+  margin-right: 1.5rem;
+  font-size: 1rem;
+  font-family: 'Fraunces', serif;
+}
+
+.node-item h3 {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+}
+
+.node-item p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+/* ===== DIGNITY LINE STYLES ===== */
+.dignity-section {
+  margin: 6rem 0;
+}
+
+.dignity-content {
+  background: rgba(59, 82, 64, 0.06);
+  padding: 3rem;
+  border-radius: calc(var(--border-radius) + 2px);
+  border: 1px solid var(--forest);
+}
+
+.standard-intro {
+  font-style: italic;
+  color: var(--text-medium);
+  margin-bottom: 3rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--text-light);
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.diagnostics {
+  display: grid;
+  gap: 2.5rem;
+}
+
+.diagnostic {
+  background: var(--paper-white);
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  border-left: 4px solid var(--terracotta);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.diagnostic h3 {
+  color: var(--terracotta);
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.diagnostic-question {
+  font-weight: 500;
+  color: var(--forest);
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.diagnostic-outcomes p {
+  margin: 0.8rem 0;
+  padding-left: 1.5rem;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.diagnostic-outcomes strong {
+  color: var(--terracotta);
+}
+
+/* ===== FAILURE MODES ===== */
+.failures-section {
+  margin: 6rem 0;
+}
+
+.failures-content {
+  display: grid;
+  gap: 2.5rem;
+  margin-top: 3rem;
+}
+
+.failure-category {
+  background: rgba(176, 106, 63, 0.08);
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  border-left: 4px solid var(--terracotta);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.failure-category h3 {
+  color: var(--terracotta);
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+}
+
+.failure-category ul {
+  margin: 0;
+  padding-left: 2rem;
+}
+
+.failure-category li {
+  margin-bottom: 1rem;
+  color: var(--text-dark);
+  line-height: 1.5;
+  font-size: 1rem;
+}
+
+.failure-category li:last-child {
+  margin-bottom: 0;
+}
+
+/* ===== DELIVERABLE SECTION ===== */
+.deliverable-section {
+  margin: 6rem 0;
+}
+
+.deliverable-content {
+  background: rgba(155, 130, 56, 0.08);
+  padding: 3rem;
+  border-radius: var(--border-radius);
+  border-left: 4px solid var(--gold);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  margin-top: 3rem;
+}
+
+.deliverable-content p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* ===== TOOLS SECTION ===== */
+.tools-section {
+  background: rgba(29, 158, 117, 0.05);
+  padding: 3rem;
+  border-radius: var(--border-radius);
+  margin-top: 4rem;
+  border: 1px solid rgba(29, 158, 117, 0.2);
+}
+
+/* ===== FOOTER ===== */
+.colophon {
+  text-align: center;
+  padding: 4rem 2rem;
+  border-top: 2px solid var(--forest);
+  margin-top: 6rem;
+  color: var(--text-medium);
+  font-size: 0.95rem;
+}
+
+.colophon p {
+  margin: 0.8rem 0;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+  .header {
+    padding: 3rem 1rem;
+  }
+  
+  .content {
+    padding: 0 1rem 3rem;
+  }
+  
+  .main-title {
+    font-size: 2.25rem;
+  }
+  
+  .subtitle {
+    font-size: 1.2rem;
+  }
+  
+  .section-head h2 {
+    font-size: 1.8rem;
+  }
+
+  .section-head::after {
+    width: 86px;
+  }
+
+  .tree-section {
+    margin-bottom: 5rem;
+    padding: 2rem;
+  }
+
+  .walkthrough-section {
+    margin-top: 4rem;
+  }
+
+  .node-item {
+    padding: 1.5rem;
+  }
+  
+  .dignity-content,
+  .deliverable-content {
+    padding: 2rem;
+  }
+  
+  .frame {
+    padding: 2rem 1.5rem;
+  }
+
+  .tree-description {
+    margin-top: 2rem;
+    padding: 1.5rem;
+  }
+
+  .walkthrough {
+    gap: 2rem;
+  }
+
+  .diagnostics,
+  .failures-content {
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-title {
+    font-size: 1.9rem;
+  }
+  
+  h2 {
+    font-size: 1.6rem;
+  }
+  
+  .section-head {
+    padding: 1.5rem 0;
+  }
+
+  .section-head h2 {
+    font-size: 1.5rem;
+  }
+
+  .tree-section {
+    margin-bottom: 4rem;
+    padding: 1.5rem;
+  }
+
+  .node-item {
+    padding: 1.25rem;
+  }
+
+  .frame {
+    padding: 1.5rem 1rem;
+  }
+
+  .dignity-content,
+  .deliverable-content {
+    padding: 1.5rem;
+  }
+}
